@@ -12,6 +12,7 @@
 <li>Flip_It — 모바일 캐주얼 게임</li>
 </ul>
 <br>
+<p><b>기술스택</b></p>
 <p><img src="https://skillicons.dev/icons?i=unity,cs,cpp,py,git,github" alt="Unity, C#, C++, Python, Git, GitHub"></p>
 <p><b>포트폴리오</b></p>
 <a href="https://fact0r1al.github.io"><img src="./portfolio_qr.png" width="120" alt="포트폴리오 QR"></a>
