@@ -1,7 +1,7 @@
-<p>현재 고등학교에 재학 중인 2학년 정종훈이라고 합니다</p>
+<h1>정종훈/FACTORIAL</h1>
 <br>
 
-<h2>THROW_THE_ROCKET</h2>
+<h2>메인 프로젝트 - THROW_THE_ROCKET</h2>
 <img src="./throw_the_rocket.gif" width="100%" alt="THROW_THE_ROCKET 플레이 화면">
 <p><b>미사일을 조종하여 장애물을 뚫고 목표 행성에 타격하세요!</b></p>
 
